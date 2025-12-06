@@ -1,0 +1,2 @@
+.fade-in{animation:fadeIn 450ms ease forwards; opacity:0}
+@keyframes fadeIn{to{opacity:1}}
